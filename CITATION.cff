@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Climate Adaptation in U.S. Agriculture: A Reproducibility and Robustness Study"
+message: "If you use this audit, cite both this repository and Burke and Emerick (2016)."
+type: software
+authors:
+  - family-names: Hasan
+    given-names: Tahmid
+version: 0.1.0
+date-released: 2026-07-21
+repository-code: https://github.com/takyurp09/climate-adaptation-replication
+

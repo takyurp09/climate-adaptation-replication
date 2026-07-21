@@ -1,0 +1,7 @@
+exhibit,model,term,published_estimate,published_se,published_n,tolerance
+Table 1,Long difference + state FE,GDD above threshold,-0.0044,0.0008,1531,0.00005
+Table 1,Panel + county/year FE,GDD above threshold,-0.0056,0.0007,48465,0.00005
+Table 1,Panel + county/state-year FE,GDD above threshold,-0.0062,0.0007,48465,0.00005
+Table 3,Panel corn revenue,GDD above threshold,-0.0046,0.0005,48465,0.00005
+Table 3,Long-difference corn revenue,GDD above threshold,-0.0042,0.0009,1516,0.00005
+

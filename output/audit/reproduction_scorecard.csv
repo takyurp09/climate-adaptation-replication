@@ -1,0 +1,4 @@
+"model","term","exhibit","published_estimate","published_se","published_n","tolerance","term.y","estimate","std_error","statistic","p_value","n","absolute_difference","status"
+"Long difference + state FE","GDD above threshold","Table 1",-0.0044,8e-04,1531,5e-05,"higher",-0.00440072028705216,0.000816831308302246,-5.38755094512586,7.79816742718391e-06,1531,7.20287052159881e-07,"Matched"
+"Panel + county/state-year FE","GDD above threshold","Table 1",-0.0062,7e-04,48465,5e-05,"higher",-0.00621532777406667,0.000710489092774574,-8.74795663617412,9.36151657437008e-10,48465,1.532777406667e-05,"Matched"
+"Panel + county/year FE","GDD above threshold","Table 1",-0.0056,7e-04,48465,5e-05,"higher",-0.00559559008465026,0.000647988923100978,-8.63531749566386,1.24070220557256e-09,48465,4.40991534973994e-06,"Matched"
