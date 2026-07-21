@@ -18,4 +18,13 @@ if (file.exists(cv_path)) {
   cv <- read.csv(cv_path)
   stopifnot(nrow(cv)==3, all(is.finite(cv$RMSE)), all(is.finite(cv$RMSE_sd)), all(cv$RMSE>0))
 }
+for (path in c("output/tables/temporal_validation.csv","output/tables/bootstrap_summary.csv","output/tables/threshold_sensitivity.csv")) {
+  if (file.exists(path)) {
+    x <- read.csv(path)
+    numeric <- vapply(x,is.numeric,logical(1))
+    stopifnot(all(vapply(x[numeric],function(z) all(is.finite(z)),logical(1))))
+  }
+}
+full_scorecard <- "output/audit/full_exhibit_scorecard.csv"
+if (file.exists(full_scorecard)) stopifnot(nrow(read.csv(full_scorecard))==11)
 message("All repository checks passed.")

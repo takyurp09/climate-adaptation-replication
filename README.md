@@ -11,6 +11,8 @@ An independent, portable R reproduction of the central empirical comparison in B
 
 > **Headline result:** the independently coded long-difference estimate on damaging heat recovers **-0.0044007**, compared with the published **-0.0044**, using the exact published sample of **1,531 counties**.
 
+Read the self-contained [v1.0 research report](report/research_report.html) or inspect the [full exhibit scorecard](output/audit/FULL_SCORECARD.md).
+
 ![Panel and long-difference temperature responses](output/figures/temperature_response.png)
 
 ## Why this project matters
@@ -25,6 +27,10 @@ This repository demonstrates:
 - long-difference construction and panel-versus-climate comparisons;
 - reproducibility engineering: checksums, declared targets, tests, and CI;
 - clear separation of published, reproduced, and original results.
+- 499-draw state-block bootstrap inference for the panel/long-difference comparison;
+- threshold sensitivity from 20C to 35C and leave-one-state-out analysis;
+- geographic-block and forward temporal prediction validation;
+- an exact `renv.lock` dependency environment.
 
 It also contains an original [Econometric Foundations module](modules/econometric-foundations/) that connects the classical regression methods from ECON 822 to the advanced panel and long-difference methods from ECON 823.
 
@@ -49,6 +55,9 @@ It also contains an original [Econometric Foundations module](modules/econometri
 | Robustness | Clustered vs. HC1 inference, weighting, and tail trimming |
 | Provenance | Source DOI, licensing, checksums, and authorship boundaries in [`docs/PROVENANCE.md`](docs/PROVENANCE.md) |
 | Econometric foundations | FWL, hypothesis tests, diagnostics, stability, and validation in [`modules/econometric-foundations/`](modules/econometric-foundations/) |
+| State-block bootstrap | 499 synchronized resamples in `output/tables/bootstrap_summary.csv` |
+| Sensitivity | Threshold, influence, and leave-one-state-out analyses |
+| Validation | Random-fold, geographic-block, and temporal holdouts with benchmarks |
 
 ## Selected outputs
 
@@ -87,6 +96,8 @@ export BURKE_EMERICK_SOURCE="/absolute/path/to/replication"
 
 Raw inputs are never modified and are excluded from Git. The audit records MD5 checksums and dimensions in `output/audit/source_manifest.csv`.
 
+The acquisition command attempts the official versioned download, checks SHA-256, extracts the archive, and validates required files. If openICPSR displays a browser challenge, save the official V1 ZIP at `data/raw/burke_emerick_replication.zip` and rerun `make data`.
+
 ### 3. Run everything
 
 ```bash
@@ -113,6 +124,7 @@ output/audit/        scorecard and source manifest
 output/figures/      publication-quality diagnostics
 output/tables/       machine-readable estimates
 modules/             self-contained econometric foundations extension
+report/              self-contained research report
 tests/               structural and result checks
 ```
 

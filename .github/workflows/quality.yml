@@ -4,8 +4,7 @@ jobs:
   static-checks:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: r-lib/actions/setup-r@v2
       - name: Validate repository contracts
         run: Rscript tests/run_tests.R
-

@@ -1,0 +1,11 @@
+"block","model","n","RMSE"
+1,"Climate model",307,0.161807434965395
+1,"Weighted-mean benchmark",307,0.192110721813695
+2,"Climate model",306,0.0954615347823272
+2,"Weighted-mean benchmark",306,0.0717695002676708
+3,"Climate model",306,0.0747857080652251
+3,"Weighted-mean benchmark",306,0.0792215478122198
+4,"Climate model",306,0.159357134733959
+4,"Weighted-mean benchmark",306,0.165870452262729
+5,"Climate model",306,0.192554246314051
+5,"Weighted-mean benchmark",306,0.207838682818695

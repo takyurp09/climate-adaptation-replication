@@ -1,0 +1,3 @@
+"model","n","RMSE"
+"Climate + county FE + trend",8751,0.184597727819403
+"County historical mean",8751,0.277673851114578

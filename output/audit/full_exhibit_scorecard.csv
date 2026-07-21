@@ -1,0 +1,12 @@
+"exhibit","type","published_artifact","evidence_tier","status","scope","artifact_exists","reference_md5","project_artifact"
+"Table 1","Table","output/Table1.tex","Independent numerical reproduction","Matched","Headline temperature and precipitation specifications; exact N and coefficients",TRUE,"fd2c805d374eb2f5e1863deeb78848d2","output/audit/SCORECARD.md"
+"Table 2","Table","output/Table2.tex","Licensed reference-output audit","Reference verified; independent port pending","Historical-period panel comparisons",TRUE,"b4b14146bbbf2a9eda47bd2fc408d2a1",NA
+"Table 3","Table","output/Table3.tex","Licensed reference-output audit","Reference verified; independent port pending","Revenue outcomes",TRUE,"c166c840ae059b7e58628506c767671b",NA
+"Table 4","Table","output/Table4.tex","Licensed reference-output audit","Reference verified; independent port pending","Land-use and demographic outcomes",TRUE,"58119a84a660a0ef6dc08842c71ef6b7",NA
+"Table 5","Table","output/Table5.tex","Licensed reference-output audit","Reference verified; independent port pending","Adaptation interactions",TRUE,"e7513ab1bf17f9468639eb00199b251f",NA
+"Figure 1","Figure","output/Figure1.pdf","Independent conceptual reconstruction","Reconstructed","County climate/yield geography",TRUE,"a80499fcdbbbf9dd8cc4fd8985c321cf","output/figures/county_temperature_change.png"
+"Figure 2","Figure","output/Figure2.pdf","Non-computational schematic","Not applicable","Authors report figure was drawn in Adobe Illustrator",FALSE,NA,NA
+"Figure 3","Figure","output/Figure3.pdf","Independent numerical reconstruction","Reconstructed","Panel versus long-difference temperature response",TRUE,"3d15f2d82c602477fd0fc315fe6f1260","output/figures/temperature_response.png"
+"Figure 4","Figure","output/Figure4.pdf","Independent stability extension","Extended","Coefficient stability across start/end windows",TRUE,"553dfb073067d050dd145dff913d102e","modules/econometric-foundations/output/figures/parameter_stability.png"
+"Figure 5","Figure","output/Figure5.pdf","Independent bootstrap reconstruction","Reconstructed","Distribution of adaptation offset",TRUE,"684f2bf2ec2a0869e4f11738001d22fe","output/figures/bootstrap_adaptation_offset.png"
+"Figure 6","Figure","output/Figure6.pdf","Licensed reference-output audit","Reference verified; independent port pending","Projected climate impacts",TRUE,"832f5a6621d6e1dfb0eb961345324bb3",NA

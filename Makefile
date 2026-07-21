@@ -1,7 +1,7 @@
-.PHONY: setup data audit analysis foundations test all clean
+.PHONY: setup data audit analysis bootstrap foundations report test all clean
 
 setup:
-	Rscript -e 'install.packages(c("haven","data.table","dplyr","fixest","ggplot2","scales","sf","testthat"), repos="https://cloud.r-project.org")'
+	Rscript -e 'renv::restore(prompt=FALSE)'
 
 data:
 	Rscript R/00_acquire_data.R
@@ -15,6 +15,14 @@ analysis:
 	Rscript R/03_diagnostics_maps.R
 	Rscript R/04_robustness.R
 	Rscript R/05_scorecard.R
+	Rscript R/07_sensitivity_validation.R
+	Rscript R/08_full_scorecard.R
+
+bootstrap:
+	Rscript R/06_bootstrap_inference.R
+
+report:
+	Rscript R/09_build_report.R
 
 foundations:
 	Rscript modules/econometric-foundations/R/run_module.R
@@ -22,7 +30,7 @@ foundations:
 test:
 	Rscript tests/run_tests.R
 
-all: audit analysis foundations test
+all: audit analysis bootstrap foundations report test
 
 clean:
 	Rscript -e 'unlink("data/derived", recursive=TRUE); unlink("output", recursive=TRUE)'
