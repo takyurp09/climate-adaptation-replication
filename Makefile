@@ -1,4 +1,4 @@
-.PHONY: setup data audit analysis test all clean
+.PHONY: setup data audit analysis foundations test all clean
 
 setup:
 	Rscript -e 'install.packages(c("haven","data.table","dplyr","fixest","ggplot2","scales","sf","testthat"), repos="https://cloud.r-project.org")'
@@ -16,10 +16,13 @@ analysis:
 	Rscript R/04_robustness.R
 	Rscript R/05_scorecard.R
 
+foundations:
+	Rscript modules/econometric-foundations/R/run_module.R
+
 test:
 	Rscript tests/run_tests.R
 
-all: audit analysis test
+all: audit analysis foundations test
 
 clean:
 	Rscript -e 'unlink("data/derived", recursive=TRUE); unlink("output", recursive=TRUE)'

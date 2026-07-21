@@ -16,3 +16,4 @@ The official replication package is archived at https://doi.org/10.3886/E114567V
 
 This project began as coursework for **ECON 823: Econometrics II** at the University of Delaware and was substantially redesigned as a standalone reproducibility and robustness study. Course materials informed the selection of the replication target; all public-facing analysis code and documentation in this repository are newly organized and authored for this project.
 
+The `modules/econometric-foundations/` extension draws on methods studied in **ECON 822: Econometric Theory I**, taught by Professor Siyan Wang in Fall 2022. It does not reproduce or distribute the course syllabus, lecture notes, assignments, solutions, instructor scripts, or original course datasets. The module consists of newly written code applying general econometric methods to the licensed Burke-Emerick data.

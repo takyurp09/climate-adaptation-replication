@@ -26,6 +26,18 @@ This repository demonstrates:
 - reproducibility engineering: checksums, declared targets, tests, and CI;
 - clear separation of published, reproduced, and original results.
 
+It also contains an original [Econometric Foundations module](modules/econometric-foundations/) that connects the classical regression methods from ECON 822 to the advanced panel and long-difference methods from ECON 823.
+
+## Econometric progression
+
+| Training layer | Methods demonstrated | Role in this project |
+|---|---|---|
+| ECON 822: Econometric Theory I | FWL, Wald restrictions, information criteria, diagnostics, stability tests, prediction validation | Establishes and verifies the regression foundations |
+| ECON 823: Econometrics II | Panel fixed effects, long differences, nonlinear exposure, clustered inference | Reproduces the climate-adaptation design |
+| Original extensions | Reproducibility scorecard, maps, confidence bands, sensitivity analysis, cross-validation | Tests transparency and robustness |
+
+![Frisch-Waugh-Lovell decomposition](modules/econometric-foundations/output/figures/fwl_decomposition.png)
+
 ## Evidence at a glance
 
 | Component | Evidence |
@@ -36,6 +48,7 @@ This repository demonstrates:
 | Geographic diagnostics | County map of 1980-2000 temperature changes |
 | Robustness | Clustered vs. HC1 inference, weighting, and tail trimming |
 | Provenance | Source DOI, licensing, checksums, and authorship boundaries in [`docs/PROVENANCE.md`](docs/PROVENANCE.md) |
+| Econometric foundations | FWL, hypothesis tests, diagnostics, stability, and validation in [`modules/econometric-foundations/`](modules/econometric-foundations/) |
 
 ## Selected outputs
 
@@ -82,6 +95,12 @@ make all
 
 Individual stages are available through `make audit`, `make analysis`, and `make test`.
 
+Run only the Econometrics I module with:
+
+```bash
+make foundations
+```
+
 ## Repository structure
 
 ```text
@@ -93,6 +112,7 @@ docs/                methods and provenance documentation
 output/audit/        scorecard and source manifest
 output/figures/      publication-quality diagnostics
 output/tables/       machine-readable estimates
+modules/             self-contained econometric foundations extension
 tests/               structural and result checks
 ```
 
@@ -108,5 +128,4 @@ Burke, Marshall, and Kyle Emerick. 2016. “Adaptation to Climate Change: Eviden
 
 ## Project context
 
-Developed from **ECON 823: Econometrics II** coursework at the University of Delaware, then substantially redesigned and extended into a standalone reproducibility project. The public repository is not the authors' replication package and is not affiliated with or endorsed by the original authors, the AEA, or the University of Delaware.
-
+Developed from **ECON 822: Econometric Theory I** and **ECON 823: Econometrics II** coursework at the University of Delaware, then substantially redesigned and extended into a standalone reproducibility project. The public repository is not the authors' replication package and is not affiliated with or endorsed by the original authors, the AEA, or the University of Delaware.

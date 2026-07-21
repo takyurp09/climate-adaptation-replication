@@ -8,5 +8,14 @@ if (file.exists("output/audit/reproduction_scorecard.csv")) {
   s <- read.csv("output/audit/reproduction_scorecard.csv")
   stopifnot(all(s$status %in% c("Matched","Approximately matched","Unresolved")))
 }
+fwl_path <- "modules/econometric-foundations/output/tables/fwl_verification.csv"
+if (file.exists(fwl_path)) {
+  fwl <- read.csv(fwl_path)
+  stopifnot(nrow(fwl)==2, max(fwl$absolute_difference)<1e-10)
+}
+cv_path <- "modules/econometric-foundations/output/tables/cross_validation_summary.csv"
+if (file.exists(cv_path)) {
+  cv <- read.csv(cv_path)
+  stopifnot(nrow(cv)==3, all(is.finite(cv$RMSE)), all(is.finite(cv$RMSE_sd)), all(cv$RMSE>0))
+}
 message("All repository checks passed.")
-
